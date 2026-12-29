@@ -1,24 +1,52 @@
-## Hi, I'm Ryan 👋
+<img src="./images/banner.gif" width="100%" alt="Pixel art of me waving on a pier at night, next to a wall of paper lanterns that lights up green like a contribution graph">
 
-💻 I’m an Information Technology student at Bicol University<br />
-🎨 I’m into front-end design and love creating clean, simple layouts<br />
-🛠️ I enjoy designing websites and making things look organized and easy to use<br />
-🌱 Still learning, but I’m really passionate about improving my skills
+<h1 align="center">Hi there, I'm Ryan <img src="./images/icon-cat.gif" height="32" alt=""></h1>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr.popsout) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/ryan-lumbis-a534653ab/"><img src="./images/linkedin.png" height="30" alt="LinkedIn"></a>
+  <a href="https://www.itsryanbuilds.me/"><img src="./images/portfolio.png" height="30" alt="Portfolio"></a>
+  <a href="https://www.itsryanbuilds.me/services"><img src="./images/services.png" height="30" alt="Services"></a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Ember](https://img.shields.io/badge/ember-1C1E24?style=for-the-badge&logo=ember.js&logoColor=#D04A37) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=itsryan504&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=itsryan504&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=itsryan504&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Full-stack developer from the Philippines, building web apps, Discord bots and tools people use every day. 4th-year BSIT student at Bicol University, open to internships and freelance work.**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<h2 align="center">My favorite projects <img src="./images/icon-laptop.png" height="22" alt=""></h2>
 
----
-[![](https://visitcount.itsvg.in/api?id=itsryan504&icon=0&color=0)](https://visitcount.itsvg.in)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.itsryanbuilds.me/projects/wisp"><img src="./images/wisp.gif" width="100%" alt="Pixel art of a small blue flame chatting in a night forest"></a>
+      <h3><a href="https://www.itsryanbuilds.me/projects/wisp">Wisp</a></h3>
+      <p>Discord bot with its own web dashboard: moderation, tickets, giveaways and more. Built solo, used by real clients.</p>
+      <p><code>discord.py</code> <code>FastAPI</code> <code>React</code> <code>MongoDB</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.itsryanbuilds.me/projects/rentkel"><img src="./images/rentkel.gif" width="100%" alt="Pixel art of a car on a coast road with a map pin above it"></a>
+      <h3><a href="https://www.itsryanbuilds.me/projects/rentkel">RentKel</a></h3>
+      <p>Online booking, GCash downpayments and live GPS tracking for a real vehicle rental business. Lead developer, team of 4.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.itsryanbuilds.me/projects/kuwago"><img src="./images/kuwago.gif" width="100%" alt="Pixel art of an owl with round glasses on a branch, next to a hanging lock"></a>
+      <h3><a href="https://www.itsryanbuilds.me/projects/kuwago">Kuwago</a></h3>
+      <p>Private life organizer for Windows and Android: encrypted passwords and notes, finances and tasks. No cloud, no account. In testing.</p>
+      <p><code>Rust</code> <code>Tauri</code> <code>React</code> <code>SQLite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.itsryanbuilds.me/projects/reelmate"><img src="./images/reelmate.gif" width="100%" alt="Pixel art of two soot sprites watching an outdoor movie with popcorn"></a>
+      <h3><a href="https://www.itsryanbuilds.me/projects/reelmate">ReelMate</a></h3>
+      <p>Shared movie and show watchlist for two people. Live now.</p>
+      <p><code>React</code> <code>Supabase</code> <code>TMDB API</code></p>
+    </td>
+  </tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h2 align="center">My stats <img src="./images/icon-lantern.png" height="28" alt=""></h2>
+
+<img src="./stats.svg" width="100%" alt="My GitHub contributions, active days and longest streak in the past year, plus 15k+ bot users and 50+ commissions done">
+
+<h2 align="center">Tech I use <img src="./images/icon-star.png" height="22" alt=""></h2>
+
+<img src="./images/tech.gif" width="100%" alt="TypeScript, Python, JavaScript, Rust, PHP, Java, React, Next.js, Tailwind CSS, Vite, Tauri, Node.js, FastAPI, discord.py, MongoDB, MySQL, Supabase, SQLite">

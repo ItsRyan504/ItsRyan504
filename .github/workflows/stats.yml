@@ -1,0 +1,27 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "17 16 * * *"   # every day, 12:17 AM in the Philippines
+  workflow_dispatch:         # or press "Run workflow" in the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw stats.svg
+        run: python3 stats/update.py "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save it if it changed
+        run: |
+          git add stats.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update stats"
+          git push
