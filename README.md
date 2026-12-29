@@ -8,7 +8,9 @@
   <a href="https://www.itsryanbuilds.me/services"><img src="./images/services.png" height="30" alt="Services"></a>
 </p>
 
-**Full-stack developer from the Philippines, building web apps, Discord bots and tools people use every day. 4th-year BSIT student at Bicol University, open to internships and freelance work.**
+**I'm a full-stack developer from the Philippines who turns everyday problems into web apps and Discord bots.**
+
+My bots serve 15k+ users, and I've completed 50+ commissions for clients. I'm a 4th-year BSIT student at Bicol University, open to internships and freelance work.
 
 <h2 align="center">My favorite projects <img src="./images/icon-laptop.png" height="22" alt=""></h2>
 
